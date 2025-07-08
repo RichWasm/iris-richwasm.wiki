@@ -1,0 +1,1 @@
+This is a list of differences between our compiler and the compiler from the original RichWasm artifact.
