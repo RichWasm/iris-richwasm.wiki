@@ -1,6 +1,8 @@
 [WebAssembly 1.0 Core Specification](https://www.w3.org/TR/wasm-core-1/#numeric-instructions)
 
-# [Numeric instructions](https://www.w3.org/TR/wasm-core-1/#numeric-instructions)
+# Instructions
+
+## [Numeric instructions](https://www.w3.org/TR/wasm-core-1/#numeric-instructions)
 
 | Instruction | |
 | --- | --- |
@@ -22,14 +24,14 @@
 | i*nn*.reinterpret_f*nn* | ✅ |
 | f*nn*.reinterpret_i*nn* | ✅ |
 
-# [Parametric instructions](https://www.w3.org/TR/wasm-core-1/#parametric-instructions)
+## [Parametric instructions](https://www.w3.org/TR/wasm-core-1/#parametric-instructions)
 
 | Instruction | |
 | --- | --- |
 | drop | ✅ |
 | select | ❌ |
 
-# [Variable instructions](https://www.w3.org/TR/wasm-core-1/#variable-instructions)
+## [Variable instructions](https://www.w3.org/TR/wasm-core-1/#variable-instructions)
 
 | Instruction | |
 | --- | --- |
@@ -39,7 +41,7 @@
 | global.get *globalidx* | ✅ |
 | global.set *globalidx* | ✅ |
 
-# [Memory instructions](https://www.w3.org/TR/wasm-core-1/#memory-instructions)
+## [Memory instructions](https://www.w3.org/TR/wasm-core-1/#memory-instructions)
 
 | Instruction | |
 | --- | --- |
@@ -60,7 +62,7 @@
 ²Via ref.store.<br>
 ³Managed by the runtime.
 
-# [Control instructions](https://www.w3.org/TR/wasm-core-1/#control-instructions)
+## [Control instructions](https://www.w3.org/TR/wasm-core-1/#control-instructions)
 
 | Instruction | |
 | --- | --- |
@@ -75,3 +77,8 @@
 | return | ✅ |
 | call *funcidx* | ✅ |
 | call_indirect *typeidx* | ✅ |
+
+# Other features
+
+* No host calls
+* No declaring or importing memories or tables
