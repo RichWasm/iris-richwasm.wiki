@@ -38,8 +38,8 @@
 | local.get *localidx* | ✅ |
 | local.set *localidx* | ✅ |
 | local.tee *localidx* | ❌ |
-| global.get *globalidx* | ✅ |
-| global.set *globalidx* | ✅ |
+| global.get *globalidx* | ❌ |
+| global.set *globalidx* | ❌ |
 
 ## [Memory instructions](https://www.w3.org/TR/wasm-core-1/#memory-instructions)
 
