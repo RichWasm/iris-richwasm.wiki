@@ -82,3 +82,4 @@
 
 * No host calls
 * No declaring or importing memories or tables
+* No start function
